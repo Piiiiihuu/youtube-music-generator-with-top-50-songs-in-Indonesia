@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+browser.json
+apple_top100_id_cache.json
+top_100_song__id_cache.json
