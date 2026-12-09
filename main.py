@@ -74,7 +74,7 @@ def main():
             video_id = results[0]["videoId"]
             yt.add_playlist_items(playlist_id, [video_id], duplicates=False)
             print(f"[{rank}/100] Ditambahkan: {query}")
-            time.sleep(0.3)  # jeda singkat agar tidak terlalu agresif
+            time.sleep(0.3) 
         except Exception as e:
             print(f"[{rank}/100] Error pada '{query}': {e}")
 
